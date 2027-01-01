@@ -1,0 +1,13 @@
+.env
+node_modules
+venv / .venv
+__pycache__
+*.pyc
+*.db / *.sqlite / *.sqlite3
+*.log
+*.zip
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+dist / build
